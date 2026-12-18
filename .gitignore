@@ -1,0 +1,16 @@
+*.exe
+*.rar
+*.zip
+Debug/
+Release/
+.vs/
+*.o
+*.d
+*.elf
+*.lss
+*.map
+*.srec
+*.eep
+*.pdsbak
+*.workspace
+Last Loaded *.DBK
