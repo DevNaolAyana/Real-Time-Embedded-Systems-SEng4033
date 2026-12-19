@@ -14,3 +14,6 @@ Release/
 *.pdsbak
 *.workspace
 Last Loaded *.DBK
+
+*.workspace
+*.pdsbak
