@@ -17,3 +17,12 @@ Last Loaded *.DBK
 
 *.workspace
 *.pdsbak
+*.o 
+*.d 
+*.elf 
+*.eep 
+*.lss 
+*.map 
+*.srec 
+Makefile 
+makedep.mk
